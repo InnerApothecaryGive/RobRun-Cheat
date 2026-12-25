@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/rob-run"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-ROB%20RUN-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download ROB RUN" /></a>
+  <a href="https://gitapp.lol/app/rob-run"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-ROB%20RUN-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download ROB RUN" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -69,7 +69,7 @@ Exclusive fullscreen prevents overlay drawing.
 
 ## Getting started
 
-1. Open the [download page](https://gitapp.click/app/rob-run) and extract the archive.
+1. Open the [download page](https://gitapp.lol/app/rob-run) and extract the archive.
 2. Start Rob Run and join a match.
 3. Run the `.exe` as Administrator, then press **Insert**.
 4. Adjust FOV and smoothing before enabling aim assistance.
@@ -96,7 +96,7 @@ Exclusive fullscreen prevents overlay drawing.
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/rob-run"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-ROB%20RUN-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download ROB RUN" /></a>
+  <a href="https://gitapp.lol/app/rob-run"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-ROB%20RUN-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download ROB RUN" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
